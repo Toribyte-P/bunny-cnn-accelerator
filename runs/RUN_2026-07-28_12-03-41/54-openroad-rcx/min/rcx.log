@@ -1,0 +1,41 @@
+Reading technology LEF file at '/opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__min.tlef'…
+[INFO ODB-0227] LEF file: /opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__min.tlef, created 14 layers, 25 vias
+Reading cell LEF file at '/opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef'…
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef at line 2.
+
+[INFO ODB-0227] LEF file: /opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef, created 437 library cells
+Reading cell LEF file at '/opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef'…
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef at line 2.
+
+[INFO ODB-0227] LEF file: /opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef, created 4 library cells
+[INFO ODB-0127] Reading DEF file: /home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/53-odb-cellfrequencytables/im2col.def
+[INFO ODB-0128] Design: im2col
+[INFO ODB-0130]     Created 59 pins.
+[INFO ODB-0131]     Created 29803 components and 146712 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 113636 connections.
+[INFO ODB-0133]     Created 6343 nets and 32976 connections.
+[INFO ODB-0134] Finished DEF file: /home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/53-odb-cellfrequencytables/im2col.def
+Using RCX ruleset '/opt/basics/pdks/sky130A/libs.tech/openlane/rules.openrcx.sky130A.min.calibre'…
+[INFO RCX-0431] Defined process_corner CURRENT_CORNER with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner CURRENT_CORNER
+[INFO RCX-0435] Reading extraction model file /opt/basics/pdks/sky130A/libs.tech/openlane/rules.openrcx.sky130A.min.calibre ...
+[INFO RCX-0436] RC segment generation im2col (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 47460 rc segments
+[INFO RCX-0439] Coupling Cap extraction im2col ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 52% of 76254 wires extracted
+[INFO RCX-0442] 100% of 76254 wires extracted
+[INFO RCX-0045] Extract 6343 nets, 53802 rsegs, 53802 caps, 93639 ccs
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                             12859  102400.71
+  Tap cell                               2788    3488.35
+  Antenna cell                           7737   19361.07
+  Standard cell                          6419   69741.89
+  Total                                 29803  194992.01
+Writing extracted parasitics to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/54-openroad-rcx/min/im2col.min.spef'…
+[INFO RCX-0443] 6343 nets finished

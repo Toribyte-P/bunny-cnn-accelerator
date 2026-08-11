@@ -1,0 +1,114 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/27-openroad-globalplacement/im2col.odb'…
+Reading design constraints file at '/home/beaver/Shared/src/impl.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Setting RC values…
+[INFO RSZ-0027] Inserted 22 input buffers.
+[INFO RSZ-0028] Inserted 33 output buffers.
+[INFO RSZ-0058] Using max wire length 6335um.
+Iteration | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------
+        0 |       0 |       0 |             0 |      6139
+      100 |      85 |       0 |             0 |      6039
+      200 |     173 |       0 |             0 |      5939
+      300 |     262 |       0 |             0 |      5839
+      400 |     349 |       0 |             0 |      5739
+      500 |     439 |       0 |             0 |      5639
+      600 |     524 |       0 |             0 |      5539
+      700 |     610 |       0 |             0 |      5439
+      800 |     689 |       0 |             0 |      5339
+      900 |     776 |       0 |             0 |      5239
+     1000 |     858 |       0 |             0 |      5139
+     1100 |     932 |       0 |             0 |      5039
+     1200 |    1007 |       0 |             0 |      4939
+     1300 |    1086 |       0 |             0 |      4839
+     1400 |    1167 |       0 |             0 |      4739
+     1500 |    1246 |       0 |             0 |      4639
+     1600 |    1323 |       0 |             0 |      4539
+     1700 |    1392 |       0 |             0 |      4439
+     1800 |    1469 |       0 |             0 |      4339
+     1900 |    1547 |       0 |             0 |      4239
+     2000 |    1632 |       0 |             0 |      4139
+     2100 |    1703 |       0 |             0 |      4039
+     2200 |    1772 |       0 |             0 |      3939
+     2300 |    1853 |       0 |             0 |      3839
+     2400 |    1932 |       0 |             0 |      3739
+     2500 |    2011 |       1 |             1 |      3639
+     2600 |    2090 |       3 |             3 |      3539
+     2700 |    2170 |       3 |             3 |      3439
+     2800 |    2240 |       3 |             3 |      3339
+     2900 |    2326 |       6 |             6 |      3239
+     3000 |    2390 |       6 |             6 |      3139
+     3100 |    2476 |       6 |             6 |      3039
+     3200 |    2570 |       8 |             8 |      2939
+     3300 |    2650 |      11 |            10 |      2839
+     3400 |    2737 |      11 |            10 |      2739
+     3500 |    2828 |      11 |            10 |      2639
+     3600 |    2894 |      13 |            11 |      2539
+     3700 |    2894 |      13 |            11 |      2439
+     3800 |    2906 |      13 |            11 |      2339
+     3900 |    2959 |      13 |            11 |      2239
+     4000 |    3051 |      13 |            11 |      2139
+     4100 |    3136 |      20 |            18 |      2039
+     4200 |    3149 |      20 |            18 |      1939
+     4300 |    3149 |      20 |            18 |      1839
+     4400 |    3149 |      20 |            18 |      1739
+     4500 |    3149 |      20 |            18 |      1639
+     4600 |    3212 |      20 |            18 |      1539
+     4700 |    3303 |      20 |            18 |      1439
+     4800 |    3385 |      25 |            21 |      1339
+     4900 |    3481 |      35 |            24 |      1239
+     5000 |    3574 |      35 |            24 |      1139
+     5100 |    3666 |      37 |            26 |      1039
+     5200 |    3712 |      40 |            28 |       939
+     5300 |    3772 |      40 |            28 |       839
+     5400 |    3846 |      40 |            28 |       739
+     5500 |    3943 |      41 |            29 |       639
+     5600 |    4043 |      41 |            29 |       539
+     5700 |    4143 |      41 |            29 |       439
+     5800 |    4230 |      41 |            29 |       339
+     5900 |    4301 |      44 |            31 |       239
+     6000 |    4359 |      44 |            31 |       139
+     6100 |    4435 |      45 |            32 |        39
+    final |    4450 |      45 |            32 |         0
+---------------------------------------------------------
+[INFO RSZ-0034] Found 31 slew violations.
+[INFO RSZ-0036] Found 30 capacitance violations.
+[INFO RSZ-0038] Inserted 45 buffers in 32 nets.
+[INFO RSZ-0039] Resized 4450 instances.
+Placement Analysis
+---------------------------------
+total displacement      13872.8 u
+average displacement        1.5 u
+max displacement           13.0 u
+original HPWL          214806.3 u
+legalized HPWL         226312.5 u
+delta HPWL                    5 %
+
+[INFO DPL-0020] Mirrored 2401 instances
+[INFO DPL-0021] HPWL before          226312.5 u
+[INFO DPL-0022] HPWL after           221516.3 u
+[INFO DPL-0023] HPWL delta               -2.1 %
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               324    1216.17
+  Tap cell                               2788    3488.35
+  Buffer                                   12      45.04
+  Timing Repair Buffer                    100    1151.10
+  Inverter                                126     581.81
+  Sequential cell                         840   17155.20
+  Multi-Input combinational cell         5082   47510.57
+  Total                                  9272   71148.24
+Writing OpenROAD database to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/31-openroad-repairdesignpostgpl/im2col.odb'…
+Writing netlist to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/31-openroad-repairdesignpostgpl/im2col.nl.v'…
+Writing powered netlist to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/31-openroad-repairdesignpostgpl/im2col.pnl.v'…
+Writing layout to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/31-openroad-repairdesignpostgpl/im2col.def'…
+Writing timing constraints to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/31-openroad-repairdesignpostgpl/im2col.sdc'…

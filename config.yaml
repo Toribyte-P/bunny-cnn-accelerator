@@ -1,0 +1,43 @@
+# Top module name. This must match the Verilog module.
+DESIGN_NAME: im2col
+
+# RTL source file. dir:: means the path is relative to this config file.
+VERILOG_FILES: dir::src/im2col_tm.sv
+
+# Clock port and period in ns.
+CLOCK_PORT: clk
+CLOCK_PERIOD: 12
+
+# Timing constraints and pin placement files.
+PNR_SDC_FILE: dir::src/impl.sdc
+SIGNOFF_SDC_FILE: dir::src/signoff.sdc
+FP_PIN_ORDER_CFG: dir::pin_order.cfg
+
+ROUTING_CORES: 6
+
+FP_CORE_UTIL: 36
+PL_TARGET_DENSITY_PCT: 46
+SYNTH_SHARE_RESOURCES: true # for optimization
+
+FP_PDN_VOFFSET: 5
+FP_PDN_HOFFSET: 5
+FP_PDN_VWIDTH: 1.6
+FP_PDN_HWIDTH: 2
+FP_PDN_VPITCH: 90
+FP_PDN_HPITCH: 30
+FP_PDN_SKIPTRIM: true
+
+# Change from DELAY 0 to DELAY 1 or DELAY 2 for aggressive ABC delay optimization
+SYNTH_STRATEGY: "DELAY 1"
+SYNTH_SIZING: true
+MAX_FANOUT_CONSTRAINT: 10
+RUN_ANTENNA_REPAIR: true
+RUN_HEURISTIC_DIODE_INSERTION: true
+
+# Antenna repair stopped on the 3-iteration cap with 2 met2 side-area pins left.
+GRT_ANTENNA_ITERS: 10
+GRT_ANTENNA_MARGIN: 25
+
+# Use the SKY130 high-density standard-cell library when the selected PDK is SKY130.
+pdk::sky130*:
+  STD_CELL_LIBRARY: sky130_fd_sc_hd

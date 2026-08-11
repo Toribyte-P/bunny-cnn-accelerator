@@ -1,0 +1,545 @@
+
+Magic 8.3 revision 489 - Compiled on Fri Jul  3 18:43:48 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "/nix/store/b6mfzvyadjz7z2sjsr1wsd0sf54sj8rl-python3.11-openlane-2.3.10/lib/python3.11/site-packages/openlane/scripts/magic/wrapper.tcl" from command line.
+> lef read /opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef
+Reading LEF data from file /opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef.
+This action cannot be undone.
+LEF read, Line 82 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 83 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 116 (Message): Unknown keyword "MINENCLOSEDAREA" in LEF file; ignoring.
+LEF read, Line 118 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 119 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 125 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 126 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 127 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 160 (Message): Unknown keyword "MINENCLOSEDAREA" in LEF file; ignoring.
+LEF read, Line 168 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 169 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 171 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 172 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 173 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 210 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 211 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 213 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 214 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 215 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 252 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 253 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 255 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 256 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 257 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 294 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 295 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read: Processed 801 lines.
+> lef read /opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef
+Reading LEF data from file /opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef.
+This action cannot be undone.
+LEF read: Processed 56536 lines.
+> lef read /opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef
+Reading LEF data from file /opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef.
+This action cannot be undone.
+LEF read: Processed 278 lines.
+> def read /home/beaver/Shared/runs/RUN_2026-07-29_08-08-36/53-odb-cellfrequencytables/im2col.def -noblockage -labels
+Reading DEF data from file /home/beaver/Shared/runs/RUN_2026-07-29_08-08-36/53-odb-cellfrequencytables/im2col.def.
+This action cannot be undone.
+  Processed 4 vias total.
+  Processed 29832 subcell instances total.
+  Processed 59 pins total.
+  Processed 2 special nets total.
+  Processed 6291 nets total.
+DEF read: Processed 183677 lines.
+Moving label "_00043_" from metal1 to via1 in cell im2col.
+Moving label "_00046_" from metal1 to via1 in cell im2col.
+Moving label "_00051_" from metal1 to via1 in cell im2col.
+Moving label "_00052_" from metal1 to via1 in cell im2col.
+Moving label "_00053_" from metal1 to via1 in cell im2col.
+Moving label "_00058_" from metal1 to via1 in cell im2col.
+Moving label "_00063_" from metal1 to via1 in cell im2col.
+Moving label "_00069_" from metal1 to via1 in cell im2col.
+Moving label "_00076_" from metal1 to via1 in cell im2col.
+Moving label "_00080_" from metal1 to via1 in cell im2col.
+Moving label "_00100_" from metal1 to via1 in cell im2col.
+Moving label "_00102_" from metal1 to via1 in cell im2col.
+Moving label "_00106_" from metal1 to via1 in cell im2col.
+Moving label "_00117_" from metal1 to via1 in cell im2col.
+Moving label "_00124_" from metal1 to via1 in cell im2col.
+Moving label "_00125_" from metal1 to via1 in cell im2col.
+Moving label "_00132_" from metal1 to via1 in cell im2col.
+Moving label "_00135_" from metal1 to via1 in cell im2col.
+Moving label "_00139_" from metal1 to via1 in cell im2col.
+Moving label "_00141_" from metal1 to via1 in cell im2col.
+Moving label "_00151_" from metal1 to via1 in cell im2col.
+Moving label "_00154_" from metal1 to via1 in cell im2col.
+Moving label "_00163_" from metal1 to via1 in cell im2col.
+Moving label "_00184_" from metal1 to via1 in cell im2col.
+Moving label "_00189_" from metal1 to via1 in cell im2col.
+Moving label "_00190_" from metal1 to via1 in cell im2col.
+Moving label "_00198_" from metal1 to via1 in cell im2col.
+Moving label "_00202_" from metal1 to via1 in cell im2col.
+Moving label "_00206_" from metal1 to via1 in cell im2col.
+Moving label "_00210_" from metal1 to via1 in cell im2col.
+Moving label "_00212_" from metal1 to via1 in cell im2col.
+Moving label "_00231_" from metal1 to via1 in cell im2col.
+Moving label "_00234_" from metal1 to via1 in cell im2col.
+Moving label "_00244_" from metal1 to via1 in cell im2col.
+Moving label "_00245_" from metal1 to via1 in cell im2col.
+Moving label "_00250_" from metal1 to via1 in cell im2col.
+Moving label "_00254_" from metal1 to via1 in cell im2col.
+Moving label "_00268_" from metal1 to via1 in cell im2col.
+Moving label "_00291_" from metal1 to via1 in cell im2col.
+Moving label "_00318_" from metal1 to via1 in cell im2col.
+Moving label "_00319_" from metal1 to via1 in cell im2col.
+Moving label "_00323_" from metal1 to via1 in cell im2col.
+Moving label "_00328_" from metal1 to via1 in cell im2col.
+Moving label "_00332_" from metal1 to via1 in cell im2col.
+Moving label "_00349_" from metal1 to via1 in cell im2col.
+Moving label "_00371_" from metal1 to via1 in cell im2col.
+Moving label "_00382_" from metal1 to via1 in cell im2col.
+Moving label "_00400_" from metal1 to via1 in cell im2col.
+Moving label "_00418_" from metal1 to via1 in cell im2col.
+Moving label "_00435_" from metal1 to via1 in cell im2col.
+Moving label "_00438_" from metal1 to via1 in cell im2col.
+Moving label "_00441_" from metal1 to via1 in cell im2col.
+Moving label "_00458_" from metal1 to via1 in cell im2col.
+Moving label "_00479_" from metal1 to via1 in cell im2col.
+Moving label "_00492_" from metal1 to via1 in cell im2col.
+Moving label "_00499_" from metal1 to via1 in cell im2col.
+Moving label "_00529_" from metal1 to via1 in cell im2col.
+Moving label "_00557_" from metal1 to via1 in cell im2col.
+Moving label "_00563_" from metal1 to via1 in cell im2col.
+Moving label "_00582_" from metal1 to via1 in cell im2col.
+Moving label "_00587_" from metal1 to via1 in cell im2col.
+Moving label "_00591_" from metal1 to via1 in cell im2col.
+Moving label "_00595_" from metal1 to via1 in cell im2col.
+Moving label "_00596_" from metal1 to via1 in cell im2col.
+Moving label "_00602_" from metal1 to via1 in cell im2col.
+Moving label "_00611_" from metal1 to via1 in cell im2col.
+Moving label "_00616_" from metal1 to via1 in cell im2col.
+Moving label "_00622_" from metal1 to via1 in cell im2col.
+Moving label "_00640_" from metal1 to via1 in cell im2col.
+Moving label "_00645_" from metal1 to via1 in cell im2col.
+Moving label "_00657_" from metal1 to via1 in cell im2col.
+Moving label "_00664_" from metal1 to via1 in cell im2col.
+Moving label "_00667_" from metal1 to via1 in cell im2col.
+Moving label "_00669_" from metal1 to via1 in cell im2col.
+Moving label "_00673_" from metal1 to via1 in cell im2col.
+Moving label "_00674_" from metal1 to via1 in cell im2col.
+Moving label "_00677_" from metal1 to via1 in cell im2col.
+Moving label "_00681_" from metal1 to via1 in cell im2col.
+Moving label "_00686_" from metal1 to via1 in cell im2col.
+Moving label "_00693_" from metal1 to via1 in cell im2col.
+Moving label "_00699_" from metal1 to via1 in cell im2col.
+Moving label "_00700_" from metal1 to via1 in cell im2col.
+Moving label "_00718_" from metal1 to via1 in cell im2col.
+Moving label "_00727_" from metal1 to via1 in cell im2col.
+Moving label "_00731_" from metal1 to via1 in cell im2col.
+Moving label "_00732_" from metal1 to via1 in cell im2col.
+Moving label "_00735_" from metal1 to via1 in cell im2col.
+Moving label "_00736_" from metal1 to via1 in cell im2col.
+Moving label "_00745_" from metal1 to via1 in cell im2col.
+Moving label "_00763_" from metal1 to via1 in cell im2col.
+Moving label "_00766_" from metal1 to via1 in cell im2col.
+Moving label "_00781_" from metal1 to via1 in cell im2col.
+Moving label "_00782_" from metal1 to via1 in cell im2col.
+Moving label "_00786_" from metal1 to via1 in cell im2col.
+Moving label "_00793_" from metal1 to via1 in cell im2col.
+Moving label "_00814_" from metal1 to via1 in cell im2col.
+Moving label "_00821_" from metal1 to via1 in cell im2col.
+Moving label "_00824_" from metal1 to via1 in cell im2col.
+Moving label "_00830_" from metal1 to via1 in cell im2col.
+Moving label "_00870_" from metal2 to via2 in cell im2col.
+Moving label "_00871_" from metal3 to via3 in cell im2col.
+Moving label "_00878_" from metal2 to via2 in cell im2col.
+Moving label "_00887_" from metal2 to via2 in cell im2col.
+Moving label "_00904_" from metal1 to viali in cell im2col.
+Moving label "_00921_" from metal2 to via2 in cell im2col.
+Moving label "_00945_" from metal1 to via1 in cell im2col.
+Moving label "_00984_" from metal2 to via2 in cell im2col.
+Moving label "_01129_" from metal2 to via1 in cell im2col.
+Moving label "_01150_" from metal1 to via1 in cell im2col.
+Moving label "_01168_" from metal1 to via1 in cell im2col.
+Moving label "_01169_" from metal2 to via2 in cell im2col.
+Moving label "_01171_" from metal2 to via2 in cell im2col.
+Moving label "_01173_" from metal2 to via2 in cell im2col.
+Moving label "_01242_" from metal2 to via2 in cell im2col.
+Moving label "_01252_" from metal1 to via1 in cell im2col.
+Moving label "_01273_" from metal2 to via2 in cell im2col.
+Moving label "_01289_" from metal2 to via2 in cell im2col.
+Moving label "_01319_" from metal1 to via1 in cell im2col.
+Moving label "_01320_" from metal2 to via2 in cell im2col.
+Moving label "_01321_" from metal1 to via1 in cell im2col.
+Moving label "_01338_" from metal2 to via2 in cell im2col.
+Moving label "_01350_" from metal1 to via1 in cell im2col.
+Moving label "_01358_" from metal2 to via2 in cell im2col.
+Moving label "_01382_" from metal1 to viali in cell im2col.
+Moving label "_01400_" from metal2 to via1 in cell im2col.
+Moving label "_01402_" from metal3 to via3 in cell im2col.
+Moving label "_01412_" from metal2 to via2 in cell im2col.
+Moving label "_01425_" from metal2 to via2 in cell im2col.
+Moving label "_01466_" from metal3 to via3 in cell im2col.
+Moving label "_01467_" from metal3 to via3 in cell im2col.
+Moving label "_01497_" from metal2 to via2 in cell im2col.
+Moving label "_01525_" from metal2 to via2 in cell im2col.
+Moving label "_01563_" from metal2 to via2 in cell im2col.
+Moving label "_01568_" from metal1 to via1 in cell im2col.
+Moving label "_01591_" from metal2 to via2 in cell im2col.
+Moving label "_01634_" from metal2 to via2 in cell im2col.
+Moving label "_01648_" from metal2 to via2 in cell im2col.
+Moving label "_01678_" from metal3 to via3 in cell im2col.
+Moving label "_01691_" from metal2 to via2 in cell im2col.
+Moving label "_01738_" from metal2 to via2 in cell im2col.
+Moving label "_01858_" from metal3 to via3 in cell im2col.
+Moving label "_01862_" from metal2 to via2 in cell im2col.
+Moving label "_01878_" from metal2 to via2 in cell im2col.
+Moving label "_01889_" from metal2 to via2 in cell im2col.
+Moving label "_01912_" from metal1 to viali in cell im2col.
+Moving label "_01931_" from metal2 to via2 in cell im2col.
+Moving label "_01965_" from metal3 to via3 in cell im2col.
+Moving label "_02018_" from metal2 to via2 in cell im2col.
+Moving label "_02105_" from metal1 to via1 in cell im2col.
+Moving label "_02136_" from metal1 to via1 in cell im2col.
+Moving label "_02187_" from metal1 to viali in cell im2col.
+Moving label "_02281_" from metal1 to via1 in cell im2col.
+Moving label "_02356_" from metal2 to via2 in cell im2col.
+Moving label "_02374_" from metal2 to via2 in cell im2col.
+Moving label "_02381_" from metal2 to via2 in cell im2col.
+Moving label "_02396_" from metal2 to via1 in cell im2col.
+Moving label "_02399_" from metal3 to via3 in cell im2col.
+Moving label "_02439_" from metal2 to via2 in cell im2col.
+Moving label "_02448_" from metal2 to via2 in cell im2col.
+Moving label "_02504_" from metal2 to via2 in cell im2col.
+Moving label "_02516_" from metal3 to via3 in cell im2col.
+Moving label "_02530_" from metal2 to via2 in cell im2col.
+Moving label "_02700_" from metal2 to via1 in cell im2col.
+Moving label "_02721_" from metal2 to via2 in cell im2col.
+Moving label "_02739_" from metal3 to via3 in cell im2col.
+Moving label "_02748_" from metal2 to via2 in cell im2col.
+Moving label "_02766_" from metal2 to via2 in cell im2col.
+Moving label "_02769_" from metal1 to via1 in cell im2col.
+Moving label "_02937_" from metal1 to via1 in cell im2col.
+Moving label "_02973_" from metal2 to via1 in cell im2col.
+Moving label "_03162_" from metal2 to via2 in cell im2col.
+Moving label "_03251_" from metal3 to via3 in cell im2col.
+Moving label "_03434_" from metal1 to via1 in cell im2col.
+Moving label "_03447_" from metal2 to via2 in cell im2col.
+Moving label "_03453_" from metal2 to via2 in cell im2col.
+Moving label "_03457_" from metal2 to via2 in cell im2col.
+Moving label "_03506_" from metal3 to via3 in cell im2col.
+Moving label "_03524_" from metal3 to via3 in cell im2col.
+Moving label "_03532_" from metal1 to via1 in cell im2col.
+Moving label "_03573_" from metal1 to via1 in cell im2col.
+Moving label "_03649_" from metal1 to via1 in cell im2col.
+Moving label "_03652_" from metal1 to viali in cell im2col.
+Moving label "_03687_" from metal3 to via3 in cell im2col.
+Moving label "_03688_" from metal3 to via3 in cell im2col.
+Moving label "_03728_" from metal1 to via1 in cell im2col.
+Moving label "_03735_" from metal3 to via3 in cell im2col.
+Moving label "_03736_" from metal1 to viali in cell im2col.
+Moving label "_03738_" from metal1 to viali in cell im2col.
+Moving label "_03756_" from metal2 to via2 in cell im2col.
+Moving label "_03762_" from metal2 to via1 in cell im2col.
+Moving label "_03775_" from metal1 to viali in cell im2col.
+Moving label "_03777_" from metal1 to via1 in cell im2col.
+Moving label "_03800_" from metal2 to via2 in cell im2col.
+Moving label "_03834_" from metal2 to via2 in cell im2col.
+Moving label "_03850_" from metal1 to via1 in cell im2col.
+Moving label "_03871_" from metal3 to via3 in cell im2col.
+Moving label "_03919_" from metal3 to via3 in cell im2col.
+Moving label "_03921_" from metal2 to via2 in cell im2col.
+Moving label "_03922_" from metal3 to via3 in cell im2col.
+Moving label "_03939_" from metal2 to via2 in cell im2col.
+Moving label "_03970_" from metal3 to via3 in cell im2col.
+Moving label "_03971_" from metal2 to via2 in cell im2col.
+Moving label "_03981_" from metal2 to via2 in cell im2col.
+Moving label "_03986_" from metal2 to via1 in cell im2col.
+Moving label "_04060_" from metal2 to via2 in cell im2col.
+Moving label "_04108_" from metal3 to via3 in cell im2col.
+Moving label "_04114_" from metal2 to via2 in cell im2col.
+Moving label "_04144_" from metal2 to via2 in cell im2col.
+Moving label "_04178_" from metal3 to via3 in cell im2col.
+Moving label "_04258_" from metal1 to viali in cell im2col.
+Moving label "_04297_" from metal1 to via1 in cell im2col.
+Moving label "_04358_" from metal1 to via1 in cell im2col.
+Moving label "_04484_" from metal1 to via1 in cell im2col.
+Moving label "_04485_" from metal1 to viali in cell im2col.
+Moving label "_04613_" from metal1 to viali in cell im2col.
+Moving label "_04620_" from metal1 to via1 in cell im2col.
+Moving label "_04776_" from metal2 to via2 in cell im2col.
+Moving label "_04896_" from metal2 to via2 in cell im2col.
+Moving label "_04938_" from metal1 to via1 in cell im2col.
+Moving label "_05040_" from metal2 to via2 in cell im2col.
+Moving label "_05055_" from metal1 to via1 in cell im2col.
+Moving label "_05069_" from metal1 to viali in cell im2col.
+Moving label "_05073_" from metal1 to viali in cell im2col.
+Moving label "_05078_" from metal1 to via1 in cell im2col.
+Moving label "_05114_" from metal1 to via1 in cell im2col.
+Moving label "_05132_" from metal2 to via1 in cell im2col.
+Moving label "_05138_" from metal1 to via1 in cell im2col.
+Moving label "_05167_" from metal1 to via1 in cell im2col.
+Moving label "_05172_" from metal2 to via2 in cell im2col.
+Moving label "acc_out\[0\]\[12\]" from metal1 to viali in cell im2col.
+Moving label "clear_acc" from metal2 to via2 in cell im2col.
+Moving label "clknet_0_clk" from metal2 to via1 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[10\]\[3\]" from metal2 to via2 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[10\]\[5\]" from metal2 to via2 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[14\]\[0\]" from metal2 to via1 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[15\]\[2\]" from metal1 to viali in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[16\]\[1\]" from metal2 to via2 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[17\]\[1\]" from metal2 to via2 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[23\]\[3\]" from metal2 to via1 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[23\]\[6\]" from metal2 to via2 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[24\]\[7\]" from metal1 to via1 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[25\]\[0\]" from metal2 to via2 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[28\]\[1\]" from metal2 to via2 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[30\]\[5\]" from metal2 to via2 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[34\]\[6\]" from metal1 to via1 in cell im2col.
+Moving label "fmap_store.fmap_storage.memory\[9\]\[4\]" from metal3 to via3 in cell im2col.
+Moving label "g_mac\[2\].u_mac.mult\[0\]" from metal2 to via1 in cell im2col.
+Moving label "g_mac\[2\].u_mac.mult\[11\]" from metal2 to via1 in cell im2col.
+Moving label "g_mac\[2\].u_mac.mult\[12\]" from metal2 to via2 in cell im2col.
+Moving label "g_mac\[3\].u_mac.mult\[12\]" from metal1 to via1 in cell im2col.
+Moving label "kernel_memory\[1\]\[4\]" from metal2 to via1 in cell im2col.
+Moving label "kernel_memory\[2\]\[2\]" from metal1 to via1 in cell im2col.
+Moving label "last_term_d1" from metal2 to via2 in cell im2col.
+Moving label "ld_addr[0]" from metal2 to via2 in cell im2col.
+Moving label "ld_addr[4]" from metal2 to via2 in cell im2col.
+Moving label "ld_data[5]" from metal2 to via2 in cell im2col.
+Moving label "ld_data[6]" from metal2 to via2 in cell im2col.
+Moving label "net93" from metal2 to via2 in cell im2col.
+Moving label "result\[10\]\[12\]" from metal1 to via1 in cell im2col.
+Moving label "result\[11\]\[13\]" from metal1 to via1 in cell im2col.
+Moving label "result\[14\]\[17\]" from metal1 to via1 in cell im2col.
+Moving label "result\[15\]\[16\]" from metal1 to via1 in cell im2col.
+Moving label "result\[2\]\[9\]" from metal1 to via1 in cell im2col.
+Moving label "result\[4\]\[18\]" from metal1 to via1 in cell im2col.
+Moving label "result\[5\]\[1\]" from metal1 to via1 in cell im2col.
+Processing im2col
+Extracting sky130_ef_sc_hd__decap_12 into sky130_ef_sc_hd__decap_12.ext:
+Extracting sky130_fd_sc_hd__decap_3 into sky130_fd_sc_hd__decap_3.ext:
+Extracting sky130_fd_sc_hd__fill_1 into sky130_fd_sc_hd__fill_1.ext:
+Extracting sky130_fd_sc_hd__tapvpwrvgnd_1 into sky130_fd_sc_hd__tapvpwrvgnd_1.ext:
+Extracting sky130_fd_sc_hd__decap_4 into sky130_fd_sc_hd__decap_4.ext:
+Extracting sky130_fd_sc_hd__decap_6 into sky130_fd_sc_hd__decap_6.ext:
+Extracting sky130_fd_sc_hd__xor2_1 into sky130_fd_sc_hd__xor2_1.ext:
+Extracting sky130_fd_sc_hd__dfxtp_2 into sky130_fd_sc_hd__dfxtp_2.ext:
+Extracting sky130_fd_sc_hd__diode_2 into sky130_fd_sc_hd__diode_2.ext:
+Extracting sky130_fd_sc_hd__decap_8 into sky130_fd_sc_hd__decap_8.ext:
+Extracting sky130_fd_sc_hd__nand2_1 into sky130_fd_sc_hd__nand2_1.ext:
+Extracting sky130_fd_sc_hd__o211a_1 into sky130_fd_sc_hd__o211a_1.ext:
+Extracting sky130_fd_sc_hd__a221o_1 into sky130_fd_sc_hd__a221o_1.ext:
+Extracting sky130_fd_sc_hd__fill_2 into sky130_fd_sc_hd__fill_2.ext:
+Extracting sky130_fd_sc_hd__dfxtp_1 into sky130_fd_sc_hd__dfxtp_1.ext:
+Extracting sky130_fd_sc_hd__o21ai_1 into sky130_fd_sc_hd__o21ai_1.ext:
+Extracting sky130_fd_sc_hd__a31o_1 into sky130_fd_sc_hd__a31o_1.ext:
+Extracting sky130_fd_sc_hd__and2_1 into sky130_fd_sc_hd__and2_1.ext:
+Extracting sky130_fd_sc_hd__a21boi_2 into sky130_fd_sc_hd__a21boi_2.ext:
+Extracting sky130_fd_sc_hd__o31a_1 into sky130_fd_sc_hd__o31a_1.ext:
+Extracting sky130_fd_sc_hd__nor2_1 into sky130_fd_sc_hd__nor2_1.ext:
+Extracting sky130_fd_sc_hd__and3b_1 into sky130_fd_sc_hd__and3b_1.ext:
+Extracting sky130_fd_sc_hd__o21ba_1 into sky130_fd_sc_hd__o21ba_1.ext:
+Extracting sky130_fd_sc_hd__or3_1 into sky130_fd_sc_hd__or3_1.ext:
+Extracting sky130_fd_sc_hd__buf_2 into sky130_fd_sc_hd__buf_2.ext:
+Extracting sky130_fd_sc_hd__mux2_1 into sky130_fd_sc_hd__mux2_1.ext:
+Extracting sky130_fd_sc_hd__clkinv_8 into sky130_fd_sc_hd__clkinv_8.ext:
+Extracting sky130_fd_sc_hd__a22o_1 into sky130_fd_sc_hd__a22o_1.ext:
+Extracting sky130_fd_sc_hd__o21a_1 into sky130_fd_sc_hd__o21a_1.ext:
+Extracting sky130_fd_sc_hd__o211ai_2 into sky130_fd_sc_hd__o211ai_2.ext:
+Extracting sky130_fd_sc_hd__xnor2_1 into sky130_fd_sc_hd__xnor2_1.ext:
+Extracting sky130_fd_sc_hd__or3b_1 into sky130_fd_sc_hd__or3b_1.ext:
+Extracting sky130_fd_sc_hd__a21o_1 into sky130_fd_sc_hd__a21o_1.ext:
+Extracting sky130_fd_sc_hd__a2bb2o_1 into sky130_fd_sc_hd__a2bb2o_1.ext:
+Extracting sky130_fd_sc_hd__or2_2 into sky130_fd_sc_hd__or2_2.ext:
+Extracting sky130_fd_sc_hd__inv_2 into sky130_fd_sc_hd__inv_2.ext:
+Extracting sky130_fd_sc_hd__buf_4 into sky130_fd_sc_hd__buf_4.ext:
+Extracting sky130_fd_sc_hd__nor2_8 into sky130_fd_sc_hd__nor2_8.ext:
+Extracting sky130_fd_sc_hd__nor4_1 into sky130_fd_sc_hd__nor4_1.ext:
+Extracting sky130_fd_sc_hd__clkinvlp_4 into sky130_fd_sc_hd__clkinvlp_4.ext:
+Extracting sky130_fd_sc_hd__or2_1 into sky130_fd_sc_hd__or2_1.ext:
+Extracting sky130_fd_sc_hd__o211ai_4 into sky130_fd_sc_hd__o211ai_4.ext:
+Extracting sky130_fd_sc_hd__nand2_2 into sky130_fd_sc_hd__nand2_2.ext:
+Extracting sky130_fd_sc_hd__nor3_1 into sky130_fd_sc_hd__nor3_1.ext:
+Extracting sky130_fd_sc_hd__o21bai_1 into sky130_fd_sc_hd__o21bai_1.ext:
+Extracting sky130_fd_sc_hd__a22oi_1 into sky130_fd_sc_hd__a22oi_1.ext:
+Extracting sky130_fd_sc_hd__inv_8 into sky130_fd_sc_hd__inv_8.ext:
+Extracting sky130_fd_sc_hd__clkbuf_8 into sky130_fd_sc_hd__clkbuf_8.ext:
+Extracting sky130_fd_sc_hd__and4_1 into sky130_fd_sc_hd__and4_1.ext:
+Extracting sky130_fd_sc_hd__a211o_1 into sky130_fd_sc_hd__a211o_1.ext:
+Extracting sky130_fd_sc_hd__a22oi_2 into sky130_fd_sc_hd__a22oi_2.ext:
+Extracting sky130_fd_sc_hd__o31ai_1 into sky130_fd_sc_hd__o31ai_1.ext:
+Extracting sky130_fd_sc_hd__o22a_1 into sky130_fd_sc_hd__o22a_1.ext:
+Extracting sky130_fd_sc_hd__a21oi_2 into sky130_fd_sc_hd__a21oi_2.ext:
+Extracting sky130_fd_sc_hd__and3_1 into sky130_fd_sc_hd__and3_1.ext:
+Extracting sky130_fd_sc_hd__a31oi_1 into sky130_fd_sc_hd__a31oi_1.ext:
+Extracting sky130_fd_sc_hd__o211ai_1 into sky130_fd_sc_hd__o211ai_1.ext:
+Extracting sky130_fd_sc_hd__a221oi_1 into sky130_fd_sc_hd__a221oi_1.ext:
+Extracting sky130_fd_sc_hd__a22oi_4 into sky130_fd_sc_hd__a22oi_4.ext:
+Extracting sky130_fd_sc_hd__xor2_2 into sky130_fd_sc_hd__xor2_2.ext:
+Extracting sky130_fd_sc_hd__o22ai_4 into sky130_fd_sc_hd__o22ai_4.ext:
+Extracting sky130_fd_sc_hd__or4b_1 into sky130_fd_sc_hd__or4b_1.ext:
+Extracting sky130_fd_sc_hd__o221a_1 into sky130_fd_sc_hd__o221a_1.ext:
+Extracting sky130_fd_sc_hd__a21oi_1 into sky130_fd_sc_hd__a21oi_1.ext:
+Extracting sky130_fd_sc_hd__nand3_1 into sky130_fd_sc_hd__nand3_1.ext:
+Extracting sky130_fd_sc_hd__nand2b_1 into sky130_fd_sc_hd__nand2b_1.ext:
+Extracting sky130_fd_sc_hd__dfxtp_4 into sky130_fd_sc_hd__dfxtp_4.ext:
+Extracting sky130_fd_sc_hd__and2_2 into sky130_fd_sc_hd__and2_2.ext:
+Extracting sky130_fd_sc_hd__o21ai_4 into sky130_fd_sc_hd__o21ai_4.ext:
+Extracting sky130_fd_sc_hd__xnor2_2 into sky130_fd_sc_hd__xnor2_2.ext:
+Extracting sky130_fd_sc_hd__a311oi_2 into sky130_fd_sc_hd__a311oi_2.ext:
+Extracting sky130_fd_sc_hd__o21ai_2 into sky130_fd_sc_hd__o21ai_2.ext:
+Extracting sky130_fd_sc_hd__o2bb2ai_1 into sky130_fd_sc_hd__o2bb2ai_1.ext:
+Extracting sky130_fd_sc_hd__and3_2 into sky130_fd_sc_hd__and3_2.ext:
+Extracting sky130_fd_sc_hd__a22o_2 into sky130_fd_sc_hd__a22o_2.ext:
+Extracting sky130_fd_sc_hd__a21boi_1 into sky130_fd_sc_hd__a21boi_1.ext:
+Extracting sky130_fd_sc_hd__a2111oi_1 into sky130_fd_sc_hd__a2111oi_1.ext:
+Extracting sky130_fd_sc_hd__a32oi_4 into sky130_fd_sc_hd__a32oi_4.ext:
+Extracting sky130_fd_sc_hd__nand3b_1 into sky130_fd_sc_hd__nand3b_1.ext:
+Extracting sky130_fd_sc_hd__o22ai_2 into sky130_fd_sc_hd__o22ai_2.ext:
+Extracting sky130_fd_sc_hd__bufinv_16 into sky130_fd_sc_hd__bufinv_16.ext:
+Extracting sky130_fd_sc_hd__nand2_4 into sky130_fd_sc_hd__nand2_4.ext:
+Extracting sky130_fd_sc_hd__and2b_1 into sky130_fd_sc_hd__and2b_1.ext:
+Extracting sky130_fd_sc_hd__clkbuf_4 into sky130_fd_sc_hd__clkbuf_4.ext:
+Extracting sky130_fd_sc_hd__a41o_1 into sky130_fd_sc_hd__a41o_1.ext:
+Extracting sky130_fd_sc_hd__nand4_1 into sky130_fd_sc_hd__nand4_1.ext:
+Extracting sky130_fd_sc_hd__o2bb2ai_2 into sky130_fd_sc_hd__o2bb2ai_2.ext:
+Extracting sky130_fd_sc_hd__or4_1 into sky130_fd_sc_hd__or4_1.ext:
+Extracting sky130_fd_sc_hd__a21bo_1 into sky130_fd_sc_hd__a21bo_1.ext:
+Extracting sky130_fd_sc_hd__nor2_2 into sky130_fd_sc_hd__nor2_2.ext:
+Extracting sky130_fd_sc_hd__o2111ai_4 into sky130_fd_sc_hd__o2111ai_4.ext:
+Extracting sky130_fd_sc_hd__clkinv_2 into sky130_fd_sc_hd__clkinv_2.ext:
+Extracting sky130_fd_sc_hd__a211oi_1 into sky130_fd_sc_hd__a211oi_1.ext:
+Extracting sky130_fd_sc_hd__a2bb2oi_1 into sky130_fd_sc_hd__a2bb2oi_1.ext:
+Extracting sky130_fd_sc_hd__o22ai_1 into sky130_fd_sc_hd__o22ai_1.ext:
+Extracting sky130_fd_sc_hd__a31oi_4 into sky130_fd_sc_hd__a31oi_4.ext:
+Extracting sky130_fd_sc_hd__a2bb2oi_2 into sky130_fd_sc_hd__a2bb2oi_2.ext:
+Extracting sky130_fd_sc_hd__nand3_2 into sky130_fd_sc_hd__nand3_2.ext:
+Extracting sky130_fd_sc_hd__o32a_1 into sky130_fd_sc_hd__o32a_1.ext:
+Extracting sky130_fd_sc_hd__and3_4 into sky130_fd_sc_hd__and3_4.ext:
+Extracting sky130_fd_sc_hd__a31oi_2 into sky130_fd_sc_hd__a31oi_2.ext:
+Extracting sky130_fd_sc_hd__or4_4 into sky130_fd_sc_hd__or4_4.ext:
+Extracting sky130_fd_sc_hd__and3b_4 into sky130_fd_sc_hd__and3b_4.ext:
+Extracting sky130_fd_sc_hd__and4bb_4 into sky130_fd_sc_hd__and4bb_4.ext:
+Extracting sky130_fd_sc_hd__inv_6 into sky130_fd_sc_hd__inv_6.ext:
+Extracting sky130_fd_sc_hd__nand4_2 into sky130_fd_sc_hd__nand4_2.ext:
+Extracting sky130_fd_sc_hd__o221ai_2 into sky130_fd_sc_hd__o221ai_2.ext:
+Extracting sky130_fd_sc_hd__o41a_1 into sky130_fd_sc_hd__o41a_1.ext:
+Extracting sky130_fd_sc_hd__and4_4 into sky130_fd_sc_hd__and4_4.ext:
+Extracting sky130_fd_sc_hd__buf_1 into sky130_fd_sc_hd__buf_1.ext:
+Extracting sky130_fd_sc_hd__nor4_2 into sky130_fd_sc_hd__nor4_2.ext:
+Extracting sky130_fd_sc_hd__o2111ai_2 into sky130_fd_sc_hd__o2111ai_2.ext:
+Extracting sky130_fd_sc_hd__o2bb2a_1 into sky130_fd_sc_hd__o2bb2a_1.ext:
+Extracting sky130_fd_sc_hd__o41ai_2 into sky130_fd_sc_hd__o41ai_2.ext:
+Extracting sky130_fd_sc_hd__and4b_4 into sky130_fd_sc_hd__and4b_4.ext:
+Extracting sky130_fd_sc_hd__o2111a_2 into sky130_fd_sc_hd__o2111a_2.ext:
+Extracting sky130_fd_sc_hd__o221ai_1 into sky130_fd_sc_hd__o221ai_1.ext:
+Extracting sky130_fd_sc_hd__or4_2 into sky130_fd_sc_hd__or4_2.ext:
+Extracting sky130_fd_sc_hd__o2111ai_1 into sky130_fd_sc_hd__o2111ai_1.ext:
+Extracting sky130_fd_sc_hd__o31a_2 into sky130_fd_sc_hd__o31a_2.ext:
+Extracting sky130_fd_sc_hd__clkinv_4 into sky130_fd_sc_hd__clkinv_4.ext:
+Extracting sky130_fd_sc_hd__o2111a_1 into sky130_fd_sc_hd__o2111a_1.ext:
+Extracting sky130_fd_sc_hd__buf_12 into sky130_fd_sc_hd__buf_12.ext:
+Extracting sky130_fd_sc_hd__a32o_1 into sky130_fd_sc_hd__a32o_1.ext:
+Extracting sky130_fd_sc_hd__o31ai_2 into sky130_fd_sc_hd__o31ai_2.ext:
+Extracting sky130_fd_sc_hd__o21bai_2 into sky130_fd_sc_hd__o21bai_2.ext:
+Extracting sky130_fd_sc_hd__o311a_1 into sky130_fd_sc_hd__o311a_1.ext:
+Extracting sky130_fd_sc_hd__and4b_1 into sky130_fd_sc_hd__and4b_1.ext:
+Extracting sky130_fd_sc_hd__o2bb2a_2 into sky130_fd_sc_hd__o2bb2a_2.ext:
+Extracting sky130_fd_sc_hd__nand4_4 into sky130_fd_sc_hd__nand4_4.ext:
+Extracting sky130_fd_sc_hd__o2bb2ai_4 into sky130_fd_sc_hd__o2bb2ai_4.ext:
+Extracting sky130_fd_sc_hd__o22a_2 into sky130_fd_sc_hd__o22a_2.ext:
+Extracting sky130_fd_sc_hd__a2111o_1 into sky130_fd_sc_hd__a2111o_1.ext:
+Extracting sky130_fd_sc_hd__o21a_2 into sky130_fd_sc_hd__o21a_2.ext:
+Extracting sky130_fd_sc_hd__nor2_4 into sky130_fd_sc_hd__nor2_4.ext:
+Extracting sky130_fd_sc_hd__o221ai_4 into sky130_fd_sc_hd__o221ai_4.ext:
+Extracting sky130_fd_sc_hd__a32oi_2 into sky130_fd_sc_hd__a32oi_2.ext:
+Extracting sky130_fd_sc_hd__nand3_4 into sky130_fd_sc_hd__nand3_4.ext:
+Extracting sky130_fd_sc_hd__buf_6 into sky130_fd_sc_hd__buf_6.ext:
+Extracting sky130_fd_sc_hd__clkbuf_16 into sky130_fd_sc_hd__clkbuf_16.ext:
+Extracting sky130_fd_sc_hd__o22a_4 into sky130_fd_sc_hd__o22a_4.ext:
+Extracting sky130_fd_sc_hd__inv_12 into sky130_fd_sc_hd__inv_12.ext:
+Extracting sky130_fd_sc_hd__o221a_2 into sky130_fd_sc_hd__o221a_2.ext:
+Extracting sky130_fd_sc_hd__o21bai_4 into sky130_fd_sc_hd__o21bai_4.ext:
+Extracting sky130_fd_sc_hd__nand2_8 into sky130_fd_sc_hd__nand2_8.ext:
+Extracting sky130_fd_sc_hd__nand3b_4 into sky130_fd_sc_hd__nand3b_4.ext:
+Extracting sky130_fd_sc_hd__nand3b_2 into sky130_fd_sc_hd__nand3b_2.ext:
+Extracting sky130_fd_sc_hd__a21oi_4 into sky130_fd_sc_hd__a21oi_4.ext:
+Extracting sky130_fd_sc_hd__a2111o_2 into sky130_fd_sc_hd__a2111o_2.ext:
+Extracting sky130_fd_sc_hd__a211oi_2 into sky130_fd_sc_hd__a211oi_2.ext:
+Extracting sky130_fd_sc_hd__a221o_4 into sky130_fd_sc_hd__a221o_4.ext:
+Extracting sky130_fd_sc_hd__a311o_2 into sky130_fd_sc_hd__a311o_2.ext:
+Extracting sky130_fd_sc_hd__a2bb2o_4 into sky130_fd_sc_hd__a2bb2o_4.ext:
+Extracting sky130_fd_sc_hd__nor3_2 into sky130_fd_sc_hd__nor3_2.ext:
+Extracting sky130_fd_sc_hd__nor3b_2 into sky130_fd_sc_hd__nor3b_2.ext:
+Extracting sky130_fd_sc_hd__a2bb2o_2 into sky130_fd_sc_hd__a2bb2o_2.ext:
+Extracting sky130_fd_sc_hd__a41oi_1 into sky130_fd_sc_hd__a41oi_1.ext:
+Extracting sky130_fd_sc_hd__a32oi_1 into sky130_fd_sc_hd__a32oi_1.ext:
+Extracting sky130_fd_sc_hd__a221oi_2 into sky130_fd_sc_hd__a221oi_2.ext:
+Extracting sky130_fd_sc_hd__or4b_4 into sky130_fd_sc_hd__or4b_4.ext:
+Extracting sky130_fd_sc_hd__or3_4 into sky130_fd_sc_hd__or3_4.ext:
+Extracting sky130_fd_sc_hd__or4bb_1 into sky130_fd_sc_hd__or4bb_1.ext:
+Extracting sky130_fd_sc_hd__or4b_2 into sky130_fd_sc_hd__or4b_2.ext:
+Extracting sky130_fd_sc_hd__a21boi_4 into sky130_fd_sc_hd__a21boi_4.ext:
+Extracting sky130_fd_sc_hd__and3b_2 into sky130_fd_sc_hd__and3b_2.ext:
+Extracting sky130_fd_sc_hd__nor3b_4 into sky130_fd_sc_hd__nor3b_4.ext:
+Extracting sky130_fd_sc_hd__and2_4 into sky130_fd_sc_hd__and2_4.ext:
+Extracting sky130_fd_sc_hd__nand4b_4 into sky130_fd_sc_hd__nand4b_4.ext:
+Extracting sky130_fd_sc_hd__a21o_4 into sky130_fd_sc_hd__a21o_4.ext:
+Extracting sky130_fd_sc_hd__inv_16 into sky130_fd_sc_hd__inv_16.ext:
+Extracting sky130_fd_sc_hd__a41o_2 into sky130_fd_sc_hd__a41o_2.ext:
+Extracting sky130_fd_sc_hd__a31o_2 into sky130_fd_sc_hd__a31o_2.ext:
+Extracting sky130_fd_sc_hd__nand4b_1 into sky130_fd_sc_hd__nand4b_1.ext:
+Extracting sky130_fd_sc_hd__a221oi_4 into sky130_fd_sc_hd__a221oi_4.ext:
+Extracting sky130_fd_sc_hd__or3_2 into sky130_fd_sc_hd__or3_2.ext:
+Extracting sky130_fd_sc_hd__buf_8 into sky130_fd_sc_hd__buf_8.ext:
+Extracting sky130_fd_sc_hd__o31ai_4 into sky130_fd_sc_hd__o31ai_4.ext:
+Extracting sky130_fd_sc_hd__a311o_1 into sky130_fd_sc_hd__a311o_1.ext:
+Extracting sky130_fd_sc_hd__a41oi_2 into sky130_fd_sc_hd__a41oi_2.ext:
+Extracting sky130_fd_sc_hd__nor4b_1 into sky130_fd_sc_hd__nor4b_1.ext:
+Extracting sky130_fd_sc_hd__nor3b_1 into sky130_fd_sc_hd__nor3b_1.ext:
+Extracting sky130_fd_sc_hd__a311oi_4 into sky130_fd_sc_hd__a311oi_4.ext:
+Extracting sky130_fd_sc_hd__nor3_4 into sky130_fd_sc_hd__nor3_4.ext:
+Extracting sky130_fd_sc_hd__a311oi_1 into sky130_fd_sc_hd__a311oi_1.ext:
+Extracting sky130_fd_sc_hd__nand4b_2 into sky130_fd_sc_hd__nand4b_2.ext:
+Extracting sky130_fd_sc_hd__a221o_2 into sky130_fd_sc_hd__a221o_2.ext:
+Extracting sky130_fd_sc_hd__a32o_4 into sky130_fd_sc_hd__a32o_4.ext:
+Extracting sky130_fd_sc_hd__inv_4 into sky130_fd_sc_hd__inv_4.ext:
+Extracting sky130_fd_sc_hd__xor2_4 into sky130_fd_sc_hd__xor2_4.ext:
+Extracting sky130_fd_sc_hd__or2_4 into sky130_fd_sc_hd__or2_4.ext:
+Extracting sky130_fd_sc_hd__o211a_4 into sky130_fd_sc_hd__o211a_4.ext:
+Extracting sky130_fd_sc_hd__and4bb_1 into sky130_fd_sc_hd__and4bb_1.ext:
+Extracting sky130_fd_sc_hd__o41ai_1 into sky130_fd_sc_hd__o41ai_1.ext:
+Extracting sky130_fd_sc_hd__o32a_2 into sky130_fd_sc_hd__o32a_2.ext:
+Extracting sky130_fd_sc_hd__a211oi_4 into sky130_fd_sc_hd__a211oi_4.ext:
+Extracting sky130_fd_sc_hd__o41a_4 into sky130_fd_sc_hd__o41a_4.ext:
+Extracting sky130_fd_sc_hd__clkbuf_1 into sky130_fd_sc_hd__clkbuf_1.ext:
+Extracting sky130_fd_sc_hd__o211a_2 into sky130_fd_sc_hd__o211a_2.ext:
+Extracting sky130_fd_sc_hd__o32ai_4 into sky130_fd_sc_hd__o32ai_4.ext:
+Extracting sky130_fd_sc_hd__or3b_4 into sky130_fd_sc_hd__or3b_4.ext:
+Extracting sky130_fd_sc_hd__and4_2 into sky130_fd_sc_hd__and4_2.ext:
+Extracting sky130_fd_sc_hd__o31a_4 into sky130_fd_sc_hd__o31a_4.ext:
+Extracting sky130_fd_sc_hd__a211o_4 into sky130_fd_sc_hd__a211o_4.ext:
+Extracting sky130_fd_sc_hd__nor4_4 into sky130_fd_sc_hd__nor4_4.ext:
+Extracting sky130_fd_sc_hd__nand2b_4 into sky130_fd_sc_hd__nand2b_4.ext:
+Extracting sky130_fd_sc_hd__o2111a_4 into sky130_fd_sc_hd__o2111a_4.ext:
+Extracting sky130_fd_sc_hd__and2b_4 into sky130_fd_sc_hd__and2b_4.ext:
+Extracting sky130_fd_sc_hd__o21a_4 into sky130_fd_sc_hd__o21a_4.ext:
+Extracting sky130_fd_sc_hd__nor4b_4 into sky130_fd_sc_hd__nor4b_4.ext:
+Extracting sky130_fd_sc_hd__clkinv_16 into sky130_fd_sc_hd__clkinv_16.ext:
+Extracting sky130_fd_sc_hd__dfrtp_4 into sky130_fd_sc_hd__dfrtp_4.ext:
+Extracting sky130_fd_sc_hd__dfrtp_1 into sky130_fd_sc_hd__dfrtp_1.ext:
+Extracting sky130_fd_sc_hd__o311a_4 into sky130_fd_sc_hd__o311a_4.ext:
+Extracting sky130_fd_sc_hd__mux4_2 into sky130_fd_sc_hd__mux4_2.ext:
+Extracting sky130_fd_sc_hd__mux4_1 into sky130_fd_sc_hd__mux4_1.ext:
+Extracting im2col into im2col.ext:
+exttospice finished.
+Using technology "sky130A", version 1.0.493-0-g0fe599b

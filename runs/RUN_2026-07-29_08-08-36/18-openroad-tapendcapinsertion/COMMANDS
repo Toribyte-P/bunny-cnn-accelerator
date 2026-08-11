@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /home/beaver/Shared/runs/RUN_2026-07-29_08-08-36/18-openroad-tapendcapinsertion/or_metrics_out.json /nix/store/b6mfzvyadjz7z2sjsr1wsd0sf54sj8rl-python3.11-openlane-2.3.10/lib/python3.11/site-packages/openlane/scripts/openroad/tapcell.tcl

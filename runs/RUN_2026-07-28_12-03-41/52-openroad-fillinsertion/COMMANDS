@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/52-openroad-fillinsertion/or_metrics_out.json /nix/store/b6mfzvyadjz7z2sjsr1wsd0sf54sj8rl-python3.11-openlane-2.3.10/lib/python3.11/site-packages/openlane/scripts/openroad/fill.tcl

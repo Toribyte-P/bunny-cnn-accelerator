@@ -1,0 +1,60 @@
+┏━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃ Macro/Instance ┃ Power Pins ┃ Disconnected ┃ Signal Pins ┃ Disconnected ┃
+┡━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│ im2col         │ VPWR       │              │ clk         │ rd_en        │
+│                │ VGND       │              │ done        │              │
+│                │            │              │ ld_addr[0]  │              │
+│                │            │              │ ld_addr[1]  │              │
+│                │            │              │ ld_addr[2]  │              │
+│                │            │              │ ld_addr[3]  │              │
+│                │            │              │ ld_addr[4]  │              │
+│                │            │              │ ld_addr[5]  │              │
+│                │            │              │ ld_data[0]  │              │
+│                │            │              │ ld_data[1]  │              │
+│                │            │              │ ld_data[2]  │              │
+│                │            │              │ ld_data[3]  │              │
+│                │            │              │ ld_data[4]  │              │
+│                │            │              │ ld_data[5]  │              │
+│                │            │              │ ld_data[6]  │              │
+│                │            │              │ ld_data[7]  │              │
+│                │            │              │ ld_en       │              │
+│                │            │              │ ld_sel_ab   │              │
+│                │            │              │ rd_addr[0]  │              │
+│                │            │              │ rd_addr[1]  │              │
+│                │            │              │ rd_addr[2]  │              │
+│                │            │              │ rd_addr[3]  │              │
+│                │            │              │ rd_data[0]  │              │
+│                │            │              │ rd_data[10] │              │
+│                │            │              │ rd_data[11] │              │
+│                │            │              │ rd_data[12] │              │
+│                │            │              │ rd_data[13] │              │
+│                │            │              │ rd_data[14] │              │
+│                │            │              │ rd_data[15] │              │
+│                │            │              │ rd_data[16] │              │
+│                │            │              │ rd_data[17] │              │
+│                │            │              │ rd_data[18] │              │
+│                │            │              │ rd_data[19] │              │
+│                │            │              │ rd_data[1]  │              │
+│                │            │              │ rd_data[20] │              │
+│                │            │              │ rd_data[21] │              │
+│                │            │              │ rd_data[22] │              │
+│                │            │              │ rd_data[23] │              │
+│                │            │              │ rd_data[24] │              │
+│                │            │              │ rd_data[25] │              │
+│                │            │              │ rd_data[26] │              │
+│                │            │              │ rd_data[27] │              │
+│                │            │              │ rd_data[28] │              │
+│                │            │              │ rd_data[29] │              │
+│                │            │              │ rd_data[2]  │              │
+│                │            │              │ rd_data[30] │              │
+│                │            │              │ rd_data[31] │              │
+│                │            │              │ rd_data[3]  │              │
+│                │            │              │ rd_data[4]  │              │
+│                │            │              │ rd_data[5]  │              │
+│                │            │              │ rd_data[6]  │              │
+│                │            │              │ rd_data[7]  │              │
+│                │            │              │ rd_data[8]  │              │
+│                │            │              │ rd_data[9]  │              │
+│                │            │              │ rst_n       │              │
+│                │            │              │ start       │              │
+└────────────────┴────────────┴──────────────┴─────────────┴──────────────┘

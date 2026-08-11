@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/beaver/Shared/runs/RUN_2026-07-28_10-31-03/tmp/e0d35a77bcad4947bd7c30dfa14babac.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/beaver/Shared/runs/RUN_2026-07-28_10-31-03/tmp/e0d35a77bcad4947bd7c30dfa14babac.bb.v"

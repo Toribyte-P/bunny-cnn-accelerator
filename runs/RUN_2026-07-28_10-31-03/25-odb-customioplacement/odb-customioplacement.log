@@ -1,0 +1,32 @@
+[WARNING ORD-0039] .openroad ignored with -python
+Top-level design name: im2col
+Block boundaries: 0 0 476830 487550
+Horizontal Tracks Origin: 340, Count: 717, Step: 680
+Vertical Tracks Origin: 230, Count: 1036, Step: 460
+Placement details for the N side
+Virtual pin count:  0
+Actual pin count:  4
+Total pin count:  4
+Tracks count:  1036
+Tracks per pin:  259
+Used tracks count:  778
+Unused track count:  258
+Starting track index:  129
+Placement details for the E side
+Virtual pin count:  0
+Actual pin count:  16
+Total pin count:  16
+Tracks count:  359
+Tracks per pin:  22
+Used tracks count:  331
+Unused track count:  28
+Starting track index:  14
+Placement details for the W side
+Virtual pin count:  0
+Actual pin count:  37
+Total pin count:  37
+Tracks count:  359
+Tracks per pin:  9
+Used tracks count:  325
+Unused track count:  34
+Starting track index:  17

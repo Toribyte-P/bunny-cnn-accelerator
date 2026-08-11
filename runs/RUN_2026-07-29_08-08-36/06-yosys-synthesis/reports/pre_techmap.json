@@ -1,0 +1,63 @@
+{
+   "creator": "Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/beaver/Shared/runs/RUN_2026-07-29_08-08-36/tmp/849f7e871d20493e9d45e1254d9c2871.lib ",
+   "modules": {
+      "\\im2col": {
+         "num_wires":         6896,
+         "num_wire_bits":     8067,
+         "num_pub_wires":     91,
+         "num_pub_wire_bits": 898,
+         "num_ports":         11,
+         "num_port_bits":     57,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         7711,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 2867,
+            "$_AND_": 124,
+            "$_DFFE_PN0P_": 6,
+            "$_DFFE_PP_": 760,
+            "$_DFF_PN0_": 6,
+            "$_DFF_P_": 68,
+            "$_MUX_": 202,
+            "$_NAND_": 195,
+            "$_NOR_": 449,
+            "$_NOT_": 131,
+            "$_ORNOT_": 207,
+            "$_OR_": 1908,
+            "$_XNOR_": 321,
+            "$_XOR_": 467
+         }
+      }
+   },
+      "design": {
+         "num_wires":         6896,
+         "num_wire_bits":     8067,
+         "num_pub_wires":     91,
+         "num_pub_wire_bits": 898,
+         "num_ports":         11,
+         "num_port_bits":     57,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         7711,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 2867,
+            "$_AND_": 124,
+            "$_DFFE_PN0P_": 6,
+            "$_DFFE_PP_": 760,
+            "$_DFF_PN0_": 6,
+            "$_DFF_P_": 68,
+            "$_MUX_": 202,
+            "$_NAND_": 195,
+            "$_NOR_": 449,
+            "$_NOT_": 131,
+            "$_ORNOT_": 207,
+            "$_OR_": 1908,
+            "$_XNOR_": 321,
+            "$_XOR_": 467
+         }
+      }
+}
+

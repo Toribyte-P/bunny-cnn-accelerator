@@ -1,0 +1,46 @@
+9 Lint warnings found.
+[GRT-0097] No global routing found for nets.
+[GRT-0097] No global routing found for nets.
+[RSZ-0062] Unable to repair all setup violations.
+[GRT-0097] No global routing found for nets.
+'GPL_CELL_PADDING' is set to 0. This step may cause overlap failures.
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[DRT-0120] Large net _00833_ has 108 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net _00835_ has 180 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net _00970_ has 146 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net net140 has 106 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net net142 has 112 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net net145 has 124 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net net146 has 114 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net net147 has 144 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net net148 has 102 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net net158 has 110 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net net253 has 124 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net net272 has 106 pins which may impact routing performance. Consider optimization.
+[DRT-0120] Large net net281 has 112 pins which may impact routing performance. Consider optimization.
+Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
+'VSRC_LOC_FILES' was not given a value, which may make the results of IR drop analysis inaccurate. If you are not integrating a top-level chip for manufacture, you may ignore this warning, otherwise, see the documentation for 'VSRC_LOC_FILES'.
+Cell 'im2col' has (1) input pin(s) without antenna gate information. They might not be connected to a gate.
+Setup violations found in the following corners:
+* max_ss_100C_1v60
+* min_ss_100C_1v60
+* nom_ss_100C_1v60
+Max Slew violations found in the following corners:
+* max_ss_100C_1v60
+* max_tt_025C_1v80
+* min_ss_100C_1v60
+* nom_ss_100C_1v60
+Max Cap violations found in the following corners:
+* max_ss_100C_1v60
+* max_tt_025C_1v80
+* min_ss_100C_1v60
+* nom_ss_100C_1v60

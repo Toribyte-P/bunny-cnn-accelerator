@@ -1,0 +1,38 @@
+%Warning-WIDTHEXPAND: /home/beaver/Shared/src/im2col_tm.sv:402:27: Operator ASSIGNDLY expects 20 bits on the Assign RHS, but Assign RHS's VARREF 'mult' generates 16 bits.
+                                                                 : ... note: In instance 'im2col.g_mac[0].u_mac'
+  402 |                 1'b1: acc <= mult;
+      |                           ^~
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.018
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: /home/beaver/Shared/src/im2col_tm.sv:403:34: Operator ADD expects 20 bits on the RHS, but RHS's VARREF 'mult' generates 16 bits.
+                                                                 : ... note: In instance 'im2col.g_mac[0].u_mac'
+  403 |                 1'b0: acc <= acc + mult;
+      |                                  ^
+%Warning-WIDTHTRUNC: /home/beaver/Shared/src/im2col_tm.sv:112:26: Bit extraction of array[8:0] requires 4 bit index, not 6 bits.
+                                                                : ... note: In instance 'im2col'
+  112 |             kernel_memory[ld_addr] <= ld_data;
+      |                          ^
+%Warning-UNUSEDPARAM: /home/beaver/Shared/src/im2col_tm.sv:26:15: Parameter is not used: 'FMAP_ADDR_W'
+                                                                : ... note: In instance 'im2col'
+   26 |     parameter FMAP_ADDR_W = $clog2(IMG_H*IMG_W),  
+      |               ^~~~~~~~~~~
+%Warning-UNUSEDPARAM: /home/beaver/Shared/src/im2col_tm.sv:27:15: Parameter is not used: 'COL_ADDR_W'
+                                                                : ... note: In instance 'im2col'
+   27 |     parameter COL_ADDR_W = $clog2((K*K)*(OUT_H*OUT_W)),  
+      |               ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/beaver/Shared/src/im2col_tm.sv:39:17: Signal is not used: 'rd_en'
+                                                                 : ... note: In instance 'im2col'
+   39 |     input logic rd_en,
+      |                 ^~~~~
+%Warning-UNUSEDSIGNAL: /home/beaver/Shared/src/im2col_tm.sv:120:11: Signal is not used: 'valid_out'
+                                                                  : ... note: In instance 'im2col'
+  120 |     logic valid_out;
+      |           ^~~~~~~~~
+%Warning-UNUSEDPARAM: /home/beaver/Shared/src/im2col_tm.sv:228:15: Parameter is not used: 'COL_ADDR_W'
+                                                                 : ... note: In instance 'im2col.fmap_store'
+  228 |     parameter COL_ADDR_W = $clog2((K*K)*(OUT_H*OUT_W)),  
+      |               ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/beaver/Shared/src/im2col_tm.sv:305:17: Signal is not used: 'rst_n'
+                                                                  : ... note: In instance 'im2col.fmap_store.fmap_storage'
+  305 |     input logic rst_n,
+      |                 ^~~~~

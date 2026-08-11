@@ -1,0 +1,127 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/opt/basics/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/33-openroad-detailedplacement/im2col.odb'…
+Reading design constraints file at '/home/beaver/Shared/src/impl.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Setting RC values…
+[INFO] Configuring cts characterization…
+[INFO] Performing clock tree synthesis…
+[INFO] Looking for the following net(s): clk
+[INFO] Running Clock Tree Synthesis…
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_2
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk" has 840 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 3 buffer(s) types.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 0 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 840.
+[INFO CTS-0029]  Sinks will be clustered in groups of up to 25 and with maximum cluster diameter of 50.0 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 25 and clustering diameter of 50.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 108.
+[INFO CTS-0024]  Normalized sink region: [(0.905047, 1.34088), (31.9155, 31.8985)].
+[INFO CTS-0025]     Width:  31.0104.
+[INFO CTS-0026]     Height: 30.5576.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 54
+    Sub-region size: 15.5052 X 30.5576
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 27
+    Sub-region size: 15.5052 X 15.2788
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 14
+    Sub-region size: 7.7526 X 15.2788
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 108.
+[INFO CTS-0018]     Created 110 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 110 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:6, 3:4, 4:8, 5:11, 6:6, 7:4, 8:9, 9:8, 10:13, 11:15, 12:12, 13:6, 14:4, 15:2, 19:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 940
+[INFO CTS-0100]  Leaf buffers 101
+[INFO CTS-0101]  Average sink wire length 702.23 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 100
+[INFO] Repairing long wires on clock nets…
+[INFO RSZ-0058] Using max wire length 6335um.
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               324    1216.17
+  Tap cell                               2788    3488.35
+  Buffer                                   12      45.04
+  Clock buffer                            135    1865.54
+  Timing Repair Buffer                    100    1151.10
+  Inverter                                126     581.81
+  Clock inverter                           75     898.36
+  Sequential cell                         840   17155.20
+  Multi-Input combinational cell         5082   47510.57
+  Total                                  9482   73912.14
+Writing OpenROAD database to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/34-openroad-cts/im2col.odb'…
+Writing netlist to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/34-openroad-cts/im2col.nl.v'…
+Writing powered netlist to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/34-openroad-cts/im2col.pnl.v'…
+Writing layout to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/34-openroad-cts/im2col.def'…
+Writing timing constraints to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/34-openroad-cts/im2col.sdc'…
+[INFO] Legalizing…
+Placement Analysis
+---------------------------------
+total displacement        965.8 u
+average displacement        0.1 u
+max displacement           10.0 u
+original HPWL          229066.3 u
+legalized HPWL         234390.7 u
+delta HPWL                    2 %
+
+[INFO DPL-0020] Mirrored 2439 instances
+[INFO DPL-0021] HPWL before          234390.7 u
+[INFO DPL-0022] HPWL after           229281.4 u
+[INFO DPL-0023] HPWL delta               -2.2 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               324    1216.17
+  Tap cell                               2788    3488.35
+  Buffer                                   12      45.04
+  Clock buffer                            135    1865.54
+  Timing Repair Buffer                    100    1151.10
+  Inverter                                126     581.81
+  Clock inverter                           75     898.36
+  Sequential cell                         840   17155.20
+  Multi-Input combinational cell         5082   47510.57
+  Total                                  9482   73912.14
+Writing OpenROAD database to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/34-openroad-cts/im2col.odb'…
+Writing netlist to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/34-openroad-cts/im2col.nl.v'…
+Writing powered netlist to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/34-openroad-cts/im2col.pnl.v'…
+Writing layout to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/34-openroad-cts/im2col.def'…
+Writing timing constraints to '/home/beaver/Shared/runs/RUN_2026-07-28_12-03-41/34-openroad-cts/im2col.sdc'…
+%OL_CREATE_REPORT cts.rpt
+[INFO CTS-0003] Total number of Clock Roots: 1.
+[INFO CTS-0004] Total number of Buffers Inserted: 110.
+[INFO CTS-0005] Total number of Clock Subnets: 110.
+[INFO CTS-0006] Total number of Sinks: 840.
+%OL_END_REPORT
