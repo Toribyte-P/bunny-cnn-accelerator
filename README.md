@@ -14,8 +14,30 @@ The convolution computation comprises of 2 main parts: (1) flattening the matrix
 Optimizations: 
 1. Rather than using combinational circuitry to calculate the addresses of the transformed matrix, we calculated them pre-computationally and hard-wired them on the circuit, since the addresses are constant sequentially. 
 2. Memory bank multiporting to allow for parallel MAC computation
-3. Data resizing to reduce space, eliminating unneeded allocation. 
+3. Data resizing to reduce space, eliminating unneeded allocation.
+
+Our Final Power Distribution:
+<img width="499" height="254" alt="Final CNN ASIC Power Distribution" src="https://github.com/user-attachments/assets/cd6e8073-8c29-4958-bbd6-1dd44e38d02f" />
 
 ## Testbench
+We decided to create two testbenches in order to facilitate debugging our Verilog code. We started with our smaller Matcol Module and primarily focused on verifying the correct tap address. This way, we can ensure that the correct calculations are being performed. Our overall CNN testbench includes loading the test images and kernels, checking all 16 cases using MAC multiplication (for a total of 144 outputs), and comparing each output to the expected feature map. Despite some issues here and there, we were able to create a testbench where all cases passed, increasing our confidence that the Verilog to GDSII flow would work properly. 
+
+<img width="526" height="384" alt="Passed Testbench" src="https://github.com/user-attachments/assets/4c20b0a9-614f-41b0-954d-9601dcc59b75" />
+
+Fun Fact! Single-layer CNNs can perform edge detection using Sobel Filters. To fully test our code, we wrote another testbench where we fed in a 16x16 image of a bunny (of course), and received an 14x14 output of the edges. This can be seen below. 
+
+<img width="403" height="311" alt="Bunny Image" src="https://github.com/user-attachments/assets/e4952c9b-d7ed-4a6c-b4ad-a5d4ac9e8442" />
+<img width="628" height="281" alt="Bunny edges" src="https://github.com/user-attachments/assets/5cfb77aa-b3cc-4064-be3b-596516266c49" />
 
 ## Outputs
+After running our Verilog through OpenLane and completing extra optimizations, we were able to eliminate all antenna errors, as well as pass DRC and LVS Checks. 
+
+<img width="838" height="248" alt="Checks passed" src="https://github.com/user-attachments/assets/887d5b07-1ac8-4cbf-8ced-ea526835f07e" />
+
+This meant that our ASIC was finally done, and below are some views of the GDSII file in KLayout and the Tiny Tapeout viewer (https://gds-viewer.tinytapeout.com/) respectively. 
+
+<img width="691" height="638" alt="KLayout ASIC View" src="https://github.com/user-attachments/assets/120ffc62-c668-440c-bda9-f86f9fbd5b6b" />
+
+<img width="308" height="310" alt="Tiny Tapeout View 1" src="https://github.com/user-attachments/assets/619fa427-e260-4de8-9a87-f62aee23cdbc" />
+<img width="541" height="529" alt="Tiny Tapeout View 2" src="https://github.com/user-attachments/assets/a4030e4d-9797-4853-8903-0acfdedbd6ab" />
+
